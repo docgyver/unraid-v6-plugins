@@ -5,7 +5,7 @@
 <!ENTITY author     "docgyver">
 <!ENTITY version    "2023.08.04">
 <!ENTITY category   "Network Services">
-<!ENTITY pluginURL  "https://raw.github.com/docgyver/unraid-v6-plugins/master/&name;.plg">
+<!ENTITY pluginURL  "https://raw.githubusercontent.com/docgyver/unraid-v6-plugins/master/denyhosts.plg">
 <!ENTITY packageURL "https://github.com/docgyver/unraid-v6-plugins/releases/download/&name;">
 <!ENTITY devplugin  "false">
 ]>
